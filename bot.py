@@ -30,6 +30,15 @@ WORKS_TEXT = """📂 *Мои работы:*
 Поиск, фильтры, цены, характеристики, фото
 👉 [Открыть каталог](https://toobeo.github.io/portfolio/beltums-3-3.html)
 
+3️⃣ *MangaKura — Аниме магазин*
+👉 [Открыть сайт](https://toobeo.github.io/portfolio/mangakurafull.html)
+
+4️⃣ *NexGear — Техника и гаджеты*
+👉 [Открыть сайт](https://toobeo.github.io/portfolio/nexgear_storefront_8.html)
+
+5️⃣ *Wheelhaus — Авто товары*
+👉 [Открыть сайт](https://toobeo.github.io/portfolio/wheelhaus.html)
+
 🗂 *Весь GitHub:*
 👉 [github.com/toobeo](https://github.com/toobeo/portfolio)"""
 
@@ -43,7 +52,10 @@ async def works(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await query.answer()
     keyboard = [
         [InlineKeyboardButton("🌐 Открыть каталог Beltums", url="https://toobeo.github.io/portfolio/beltums-3-3.html")],
-        [InlineKeyboardButton("🗂 GitHub портфолио", url="https://github.com/toobeo/portfolio.git")],
+        [InlineKeyboardButton("🎌 MangaKura", url="https://toobeo.github.io/portfolio/mangakurafull.html")],
+        [InlineKeyboardButton("💻 NexGear", url="https://toobeo.github.io/portfolio/nexgear_storefront_8.html")],
+        [InlineKeyboardButton("🚗 Wheelhaus", url="https://toobeo.github.io/portfolio/wheelhaus.html")],
+        [InlineKeyboardButton("🗂 GitHub портфолио", url="https://github.com/toobeo/portfolio")],
         [InlineKeyboardButton("⬅️ Назад", callback_data="back")]
     ]
     reply_markup = InlineKeyboardMarkup(keyboard)
